@@ -1,0 +1,11 @@
+<section class="grid grid-cols-3 grid-rows-3 gap-5 place-items-center">
+    <div *ngFor=" let card of cards" class="mt-5">
+
+        <ul class="flex flex-col rounded-lg gap-5 items-center w-72 h-80 transition duration-150 hover:scale-105 bg-[#E6E6FA] shadow-xl">
+            <li><img [src]="card.picture.large" class="rounded-lg mt-5"></li>
+            <li class="text-xl font-bold text-[rgb(48,43,43)] hover:-translate-y-1" >{{card.name.first}}</li>
+            <li class="text-lg font-medium text-[#640a0a] hover:hover:rotate-6">{{card.location.country}}</li>
+            <li class="text-lg font-medium text-[#2224a8] hover:hover:-translate-y-2">{{card.email}}</li>
+        </ul>
+    </div>
+</section>
